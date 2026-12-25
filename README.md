@@ -1,3 +1,4 @@
-
-
-
+- Software Developer at Mprise Agriware
+- 20 👴
+- Personal Trainer & kick box instructor
+- AI enthousiast
