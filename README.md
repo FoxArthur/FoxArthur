@@ -1,4 +1,5 @@
 - Software Developer at Mprise Agriware
 - 20 👴
+- LinkedIn: https://www.linkedin.com/in/arthur-vos-39a977248/
 - Personal Trainer & kick box instructor
 - AI enthousiast
